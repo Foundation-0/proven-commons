@@ -74,7 +74,7 @@ from its repo name, the table below gives both.
 
 <!-- BEGIN GENERATED: libraries. scripts/sync.py writes this block; do not edit it by hand. -->
 
-Snapshot of the [Proven-Commons](https://github.com/Proven-Commons) org, synced 2026-12-12: 39 library repos, 31 of them in the workspace. Each workspace library is pinned to a commit of its upstream default branch whose `lean-toolchain` is `leanprover/lean4:v4.35.0`, the toolchain of this workspace. None of them requires another package.
+Snapshot of the [Proven-Commons](https://github.com/Proven-Commons) org, synced 2026-12-19: 39 library repos, 31 of them in the workspace. Each workspace library is pinned to a commit of its upstream default branch whose `lean-toolchain` is `leanprover/lean4:v4.35.0`, the toolchain of this workspace. None of them requires another package.
 
 | Repo | Upstream description | Pinned commit | Proof audit | Verified bar | License |
 | --- | --- | --- | --- | --- | --- |
@@ -118,13 +118,13 @@ Not in the workspace yet:
 
 | Repo | Upstream description | Why not yet | License |
 | --- | --- | --- | --- |
-| [cbor](https://github.com/Proven-Commons/cbor) | lean CBOR decoder (RFC 8949) | Top-level module Spec is also used by tar | Apache-2.0 |
-| [der](https://github.com/Proven-Commons/der) | Lean ASN.1 DER element reader (X.690) | Top-level module Spec is also used by tar | Apache-2.0 |
+| [cbor](https://github.com/Proven-Commons/cbor) | lean CBOR decoder (RFC 8949) | Top-level module Spec is also used by bech32 | Apache-2.0 |
+| [der](https://github.com/Proven-Commons/der) | Lean ASN.1 DER element reader (X.690) | Top-level module Spec is also used by bech32 | Apache-2.0 |
 | [jws](https://github.com/Proven-Commons/jws) | Lean JWS compact serialization parser and claim checks | Top-level module Json is also used by json | Apache-2.0 |
 | [mcproof](https://github.com/Proven-Commons/mcproof) | formal verification domain for models to operate within | No lakefile on its default branch | none |
-| [ntp](https://github.com/Proven-Commons/ntp) | Lean NTP wire packet parser | Top-level module Spec is also used by tar | Apache-2.0 |
+| [ntp](https://github.com/Proven-Commons/ntp) | Lean NTP wire packet parser | Top-level module Spec is also used by bech32 | Apache-2.0 |
 | [proving-grounds](https://github.com/Proven-Commons/proving-grounds) | prove your right | It uses leanprover/lean4:v4.36.0, and the workspace uses leanprover/lean4:v4.35.0 | none |
-| [sqlite](https://github.com/Proven-Commons/sqlite) | Lean SQLite file format reader: header, pages, records | Top-level module Spec is also used by tar | Apache-2.0 |
+| [sqlite](https://github.com/Proven-Commons/sqlite) | Lean SQLite file format reader: header, pages, records | Top-level module Spec is also used by bech32 | Apache-2.0 |
 | [uri](https://github.com/Proven-Commons/uri) | Lean URI reference resolution (RFC 3986, sections 3 and 5.2) | No lakefile on its default branch | Apache-2.0 |
 
 Joint proof build: `AnthologyProofs` imports the proof libraries of 15 packages (bencode, cedar, codec, csv, dns, ip, json, pep440, png, protobuf, rfc, semver, toml, utf, uuid). 13 packages (bech32, clienthello, dhcpv4, hostname, hpack, http, messagepack, mqtt, path, punycode, ssh, tar, xml) have proof libraries whose top-level module names are also used by other packages. `scripts/build-all.sh` builds those one package at a time. See issue #4.

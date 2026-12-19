@@ -1,7 +1,7 @@
 {
   "org": "Proven-Commons",
   "toolchain": "leanprover/lean4:v4.35.0",
-  "synced": "2026-12-12",
+  "synced": "2026-12-19",
   "repos": [
     {
       "repo": "bech32",
@@ -113,7 +113,7 @@
       "branch": "main",
       "license": "Apache-2.0",
       "state": "pending",
-      "reason": "top-level module Spec is also used by tar"
+      "reason": "top-level module Spec is also used by bech32"
     },
     {
       "repo": "cedar",
@@ -316,7 +316,7 @@
       "branch": "main",
       "license": "Apache-2.0",
       "state": "pending",
-      "reason": "top-level module Spec is also used by tar"
+      "reason": "top-level module Spec is also used by bech32"
     },
     {
       "repo": "dhcpv4",
@@ -803,7 +803,7 @@
       "branch": "main",
       "license": "Apache-2.0",
       "state": "pending",
-      "reason": "top-level module Spec is also used by tar"
+      "reason": "top-level module Spec is also used by bech32"
     },
     {
       "repo": "path",
@@ -1200,7 +1200,7 @@
       "branch": "main",
       "license": "Apache-2.0",
       "state": "pending",
-      "reason": "top-level module Spec is also used by tar"
+      "reason": "top-level module Spec is also used by bech32"
     },
     {
       "repo": "ssh",
